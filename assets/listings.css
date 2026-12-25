@@ -1,0 +1,5 @@
+.tradky-listings-grid,.tradky-gallery,.tradky-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem;margin:1rem 0}
+.tradky-listings-grid article,.tradky-details,.tradky-agent{border:1px solid #dfe5e7;border-radius:.65rem;padding:1rem}
+.tradky-listings-grid img,.tradky-gallery img{width:100%;height:auto;display:block;border-radius:.4rem}
+.tradky-filters label{display:grid;gap:.25rem}.tradky-filters :is(input,select,button){min-width:0;max-width:100%;padding:.45rem}
+.tradky-pagination{display:flex;gap:1rem;margin:1rem 0}.tradky-details dt{font-weight:650}
